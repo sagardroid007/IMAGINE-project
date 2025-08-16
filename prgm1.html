@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html ng-app>
+<head>
+<meta charset="UTF-8">
+<title>Factorial & Square</title>
+<script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+<body ng-init="fact=function(n){n=parseInt(n);return (n<0)?'Undefined':(n?Array.from({length:n},(_,i)=>i+1).reduce((a,b)=>a*b,1):1)}">
+<h2>Factorial & Square</h2>
+<input type="number" ng-model="n" placeholder="Enter number">
+<div ng-if="n!==undefined">
+<p>Square: {{n*n}}</p>
+<p>Factorial: {{fact(n)}}</p>
+</div>
+</body>
+</html>
